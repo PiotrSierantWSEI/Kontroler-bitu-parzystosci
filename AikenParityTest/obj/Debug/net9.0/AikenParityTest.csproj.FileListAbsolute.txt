@@ -1,0 +1,14 @@
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\bin\Debug\net9.0\AikenParityTest.exe
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\bin\Debug\net9.0\AikenParityTest.deps.json
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\bin\Debug\net9.0\AikenParityTest.runtimeconfig.json
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\bin\Debug\net9.0\AikenParityTest.dll
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\bin\Debug\net9.0\AikenParityTest.pdb
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\obj\Debug\net9.0\AikenParityTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\obj\Debug\net9.0\AikenParityTest.AssemblyInfoInputs.cache
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\obj\Debug\net9.0\AikenParityTest.AssemblyInfo.cs
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\obj\Debug\net9.0\AikenParityTest.csproj.CoreCompileInputs.cache
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\obj\Debug\net9.0\AikenParityTest.dll
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\obj\Debug\net9.0\refint\AikenParityTest.dll
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\obj\Debug\net9.0\AikenParityTest.pdb
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\obj\Debug\net9.0\AikenParityTest.genruntimeconfig.cache
+C:\Users\piotr\Desktop\Kontroler bitu parzystości\AikenParityTest\obj\Debug\net9.0\ref\AikenParityTest.dll
